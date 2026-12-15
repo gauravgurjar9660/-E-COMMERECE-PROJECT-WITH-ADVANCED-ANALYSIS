@@ -15,7 +15,9 @@
 ## Project Snapshot (Key Numbers)
 
 <img width="1282" height="762" alt="E-COM CHART-1" src="https://github.com/user-attachments/assets/9c481d22-7911-47f4-b0ac-ca7136083e73" />
+
 <img width="1552" height="797" alt="E-COM CHART-2" src="https://github.com/user-attachments/assets/4dd65382-1f2f-4d93-b6af-4d6f934b7efc" />
+
 <img width="1332" height="822" alt="E-COM CHART-3" src="https://github.com/user-attachments/assets/59067d5d-f797-4f3c-bc55-12ceabb49ca4" />
 
 | Total Customers | Active Buyers | Champion Revenue Share | Max Cross-Sell Lift | Avg. Discount Rate |
