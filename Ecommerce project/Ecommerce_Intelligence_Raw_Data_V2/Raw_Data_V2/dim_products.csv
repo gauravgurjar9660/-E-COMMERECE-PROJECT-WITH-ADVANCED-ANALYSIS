@@ -1,0 +1,501 @@
+Product_ID,Product_Name,Category,Sub_Category,Brand,Base_Price,Unit_Cost
+PROD0001,Realme Smartphones Model-001,Electronics,Smartphones,Realme,40299.0,33865.8
+PROD0002,Lenovo Laptops Model-002,Electronics,Laptops,Lenovo,61199.0,51194.12
+PROD0003,Realme Wireless Earbuds Model-003,Electronics,Wireless Earbuds,Realme,4499.0,3592.23
+PROD0004,Ambrane Power Banks & Chargers Model-004,Electronics,Power Banks & Chargers,Ambrane,2899.0,2448.44
+PROD0005,HP Wireless Mouse & Keyboards Model-005,Electronics,Wireless Mouse & Keyboards,HP,1449.0,1133.83
+PROD0006,Noise Smartwatches Model-006,Electronics,Smartwatches,Noise,3349.0,2563.97
+PROD0007,Samsung Smartphones Model-007,Electronics,Smartphones,,46299.0,36601.45
+PROD0008,Lenovo Laptops Model-008,Electronics,Laptops,Lenovo,73949.0,62296.81
+PROD0009,Realme Wireless Earbuds Model-009,Electronics,Wireless Earbuds,Realme,4399.0,3381.8
+PROD0010,Anker Power Banks & Chargers Model-010,Electronics,Power Banks & Chargers,Anker,3249.0,2732.92
+PROD0011,HP Wireless Mouse & Keyboards Model-011,Electronics,Wireless Mouse & Keyboards,HP,1949.0,1651.56
+PROD0012,Amazfit Smartwatches Model-012,Electronics,Smartwatches,Amazfit,8499.0,7175.38
+PROD0013,OnePlus Smartphones Model-013,Electronics,Smartphones,OnePlus,17599.0,13838.07
+PROD0014,Lenovo Laptops Model-014,Electronics,Laptops,Lenovo,51599.0,43762.72
+PROD0015,Realme Wireless Earbuds Model-015,Electronics,Wireless Earbuds,Realme,3599.0,3006.67
+PROD0016,Mi Power Banks & Chargers Model-016,Electronics,Power Banks & Chargers,Mi,3449.0,2847.86
+PROD0017,Logitech Wireless Mouse & Keyboards Model-017,Electronics,Wireless Mouse & Keyboards,Logitech,749.0,580.86
+PROD0018,Amazfit Smartwatches Model-018,Electronics,Smartwatches,Amazfit,6649.0,5552.22
+PROD0019,Samsung Smartphones Model-019,Electronics,Smartphones,Samsung,45749.0,37149.98
+PROD0020,Acer Laptops Model-020,Electronics,Laptops,Acer,77449.0,62014.79
+PROD0021,Noise Wireless Earbuds Model-021,Electronics,Wireless Earbuds,Noise,5599.0,4304.2
+PROD0022,Ambrane Power Banks & Chargers Model-022,Electronics,Power Banks & Chargers,Ambrane,1349.0,1141.54
+PROD0023,Logitech Wireless Mouse & Keyboards Model-023,Electronics,Wireless Mouse & Keyboards,Logitech,3599.0,3030.5
+PROD0024,Amazfit Smartwatches Model-024,Electronics,Smartwatches,Amazfit,3149.0,2410.22
+PROD0025,OnePlus Smartphones Model-025,Electronics,Smartphones,OnePlus,30849.0,26143.54
+PROD0026,Dell Laptops Model-026,Electronics,Laptops,Dell,76699.0,60196.51
+PROD0027,boAt Wireless Earbuds Model-027,Electronics,Wireless Earbuds,boAt,1649.0,1278.89
+PROD0028,Mi Power Banks & Chargers Model-028,Electronics,Power Banks & Chargers,Mi,2649.0,2241.1
+PROD0029,Logitech Wireless Mouse & Keyboards Model-029,Electronics,Wireless Mouse & Keyboards,Logitech,4449.0,3409.62
+PROD0030,Fire-Boltt Smartwatches Model-030,electronics,Smartwatches,Fire-Boltt,5349.0,4199.8
+PROD0031,Redmi Smartphones Model-031,Electronics,Smartphones,Redmi,35149.0,27489.59
+PROD0032,Dell Laptops Model-032,Electronics,Laptops,Dell,77999.0,64534.42
+PROD0033,OnePlus Wireless Earbuds Model-033,Electronics,Wireless Earbuds,OnePlus,5649.0,4553.06
+PROD0034,Ambrane Power Banks & Chargers Model-034,Electronics,Power Banks & Chargers,Ambrane,1899.0,1466.59
+PROD0035,HP Wireless Mouse & Keyboards Model-035,Electronics,Wireless Mouse & Keyboards,HP,4399.0,3610.68
+PROD0036,Noise Smartwatches Model-036,Electronics,Smartwatches,Noise,6949.0,5904.89
+PROD0037,Redmi Smartphones Model-037,Electronics,Smartphones,Redmi,22749.0,19088.39
+PROD0038,Lenovo Laptops Model-038,Electronics,Laptops,Lenovo,35249.0,29682.95
+PROD0039,boAt Wireless Earbuds Model-039,Electronics,Wireless Earbuds,boAt,1799.0,1478.34
+PROD0040,Anker Power Banks & Chargers Model-040,Electronics,Power Banks & Chargers,Anker,1949.0,1654.86
+PROD0041,HP Wireless Mouse & Keyboards Model-041,Electronics,Wireless Mouse & Keyboards,HP,1949.0,1497.62
+PROD0042,Fire-Boltt Smartwatches Model-042,Electronics,Smartwatches,Fire-Boltt,9699.0,8187.83
+PROD0043,OnePlus Smartphones Model-043,Electronics,Smartphones,OnePlus,24549.0,19863.59
+PROD0044,Lenovo Laptops Model-044,Electronics,Laptops,Lenovo,79099.0,64551.66
+PROD0045,Realme Wireless Earbuds Model-045,Electronics,Wireless Earbuds,Realme,6149.0,4753.39
+PROD0046,Mi Power Banks & Chargers Model-046,Electronics,Power Banks & Chargers,Mi,2899.0,2214.17
+PROD0047,HP Wireless Mouse & Keyboards Model-047,Electronics,Wireless Mouse & Keyboards,HP,2349.0,1985.03
+PROD0048,boAt Smartwatches Model-048,Electronics,Smartwatches,boAt,2949.0,2371.1
+PROD0049,Realme Smartphones Model-049,Electronics,Smartphones,Realme,31749.0,24473.47
+PROD0050,Lenovo Laptops Model-050,Electronics,Laptops,Lenovo,43149.0,36631.55
+PROD0051,OnePlus Wireless Earbuds Model-051,Electronics,Wireless Earbuds,OnePlus,4199.0,3249.4
+PROD0052,Mi Power Banks & Chargers Model-052,Electronics,Power Banks & Chargers,Mi,1149.0,960.27
+PROD0053,HP Wireless Mouse & Keyboards Model-053,Electronics,Wireless Mouse & Keyboards,HP,3149.0,2540.85
+PROD0054,Fire-Boltt Smartwatches Model-054,Electronics,Smartwatches,Fire-Boltt,4349.0,3464.55
+PROD0055,Realme Smartphones Model-055,Electronics,Smartphones,Realme,15899.0,12428.8
+PROD0056,Dell Laptops Model-056,Electronics,Laptops,Dell,39699.0,32509.16
+PROD0057,boAt Wireless Earbuds Model-057,Electronics,Wireless Earbuds,boAt,2599.0,1976.82
+PROD0058,Ambrane Power Banks & Chargers Model-058,Electronics,Power Banks & Chargers,Ambrane,1699.0,1312.85
+PROD0059,Logitech Wireless Mouse & Keyboards Model-059,Electronics,Wireless Mouse & Keyboards,Logitech,1499.0,1270.89
+PROD0060,Noise Smartwatches Model-060,Electronics,Smartwatches,Noise,6449.0,5356.18
+PROD0061,Samsung Smartphones Model-061,Electronics,Smartphones,Samsung,54199.0,42940.15
+PROD0062,Acer Laptops Model-062,Electronics,Laptops,Acer,54049.0,44131.51
+PROD0063,OnePlus Wireless Earbuds Model-063,Electronics,Wireless Earbuds,OnePlus,3799.0,2999.96
+PROD0064,Anker Power Banks & Chargers Model-064,Electronics,Power Banks & Chargers,Anker,1949.0,1513.87
+PROD0065,Portronics Wireless Mouse & Keyboards Model-065,Electronics,Wireless Mouse & Keyboards,Portronics,4499.0,3648.49
+PROD0066,Noise Smartwatches Model-066,Electronics,Smartwatches,Noise,4449.0,3473.91
+PROD0067,Vivo Smartphones Model-067,Electronics,Smartphones,Vivo,20149.0,16682.82
+PROD0068,Asus Laptops Model-068,Electronics,Laptops,Asus,77349.0,63708.09
+PROD0069,Sony Wireless Earbuds Model-069,Electronics,Wireless Earbuds,Sony,5399.0,4231.98
+PROD0070,Ambrane Power Banks & Chargers Model-070,Electronics,Power Banks & Chargers,Ambrane,1049.0,850.38
+PROD0071,HP Wireless Mouse & Keyboards Model-071,Electronics,Wireless Mouse & Keyboards,HP,4349.0,3565.23
+PROD0072,Fire-Boltt Smartwatches Model-072,Electronics,Smartwatches,Fire-Boltt,4299.0,3458.32
+PROD0073,Redmi Smartphones Model-073,Electronics,Smartphones,Redmi,26849.0,22640.07
+PROD0074,Asus Laptops Model-074,Electronics,Laptops,Asus,46749.0,37362.51
+PROD0075,Noise Wireless Earbuds Model-075,Electronics,Wireless Earbuds,Noise,1349.0,1027.89
+PROD0076,Mi Power Banks & Chargers Model-076,Electronics,Power Banks & Chargers,Mi,2049.0,1559.42
+PROD0077,HP Wireless Mouse & Keyboards Model-077,Electronics,Wireless Mouse & Keyboards,HP,2099.0,1646.59
+PROD0078,Fire-Boltt Smartwatches Model-078,Electronics,Smartwatches,Fire-Boltt,4549.0,3702.05
+PROD0079,OnePlus Smartphones Model-079,Electronics,Smartphones,OnePlus,43149.0,34314.28
+PROD0080,Acer Laptops Model-080,Electronics,Laptops,Acer,61199.0,50329.9
+PROD0081,Sony Wireless Earbuds Model-081,Electronics,Wireless Earbuds,Sony,3899.0,3292.94
+PROD0082,Portronics Power Banks & Chargers Model-082,Electronics,Power Banks & Chargers,Portronics,2849.0,2298.77
+PROD0083,Dell Wireless Mouse & Keyboards Model-083,Electronics,Wireless Mouse & Keyboards,Dell,3999.0,3314.5
+PROD0084,Noise Smartwatches Model-084,Electronics,Smartwatches,Noise,2299.0,1865.67
+PROD0085,Vivo Smartphones Model-085,Electronics,Smartphones,Vivo,34499.0,27429.11
+PROD0086,Lenovo Laptops Model-086,Electronics,Laptops,Lenovo,71799.0,56437.69
+PROD0087,OnePlus Wireless Earbuds Model-087,Electronics,Wireless Earbuds,OnePlus,4549.0,3660.7
+PROD0088,Anker Power Banks & Chargers Model-088,Electronics,Power Banks & Chargers,Anker,3349.0,2814.49
+PROD0089,Dell Wireless Mouse & Keyboards Model-089,Electronics,Wireless Mouse & Keyboards,Dell,2949.0,2295.09
+PROD0090,Noise Smartwatches Model-090,Electronics ,Smartwatches,Noise,2699.0,2163.45
+PROD0091,Samsung Smartphones Model-091,Electronics,Smartphones,Samsung,20149.0,16119.92
+PROD0092,Dell Laptops Model-092,Electronics,Laptops,Dell,36399.0,30248.05
+PROD0093,OnePlus Wireless Earbuds Model-093,Electronics,Wireless Earbuds,OnePlus,6699.0,5336.13
+PROD0094,Portronics Power Banks & Chargers Model-094,Electronics,Power Banks & Chargers,Portronics,1049.0,798.93
+PROD0095,HP Wireless Mouse & Keyboards Model-095,Electronics,Wireless Mouse & Keyboards,HP,3099.0,2505.73
+PROD0096,Noise Smartwatches Model-096,Electronics,Smartwatches,Noise,6249.0,4857.98
+PROD0097,Realme Smartphones Model-097,Electronics,Smartphones,Realme,49099.0,41237.18
+PROD0098,Lenovo Laptops Model-098,Electronics,Laptops,Lenovo,77799.0,65259.66
+PROD0099,Noise Wireless Earbuds Model-099,Electronics,Wireless Earbuds,Noise,3949.0,3300.39
+PROD0100,Mi Power Banks & Chargers Model-100,Electronics,Power Banks & Chargers,Mi,2199.0,1752.48
+PROD0101,Peter England Men Apparel Model-101,Fashion,Men Apparel,Peter England,2649.0,1216.52
+PROD0102,Biba Women Apparel Model-102,Fashion,Women Apparel,Biba,2349.0,1173.67
+PROD0103,Adidas Running Shoes Model-103,Fashion,Running Shoes,Adidas,4099.0,2342.69
+PROD0104,American Tourister Backpacks & Bags Model-104,Fashion,Backpacks & Bags,American Tourister,3899.0,2082.01
+PROD0105,HRX Gym Socks & Accessories Model-105,Fashion,Gym Socks & Accessories,HRX,849.0,400.44
+PROD0106,Roadster Men Apparel Model-106,Fashion,Men Apparel,Roadster,1549.0,731.57
+PROD0107,Vero Moda Women Apparel Model-107,Fashion,Women Apparel,Vero Moda,3399.0,1533.56
+PROD0108,Nike Running Shoes Model-108,Fashion,Running Shoes,Nike,6949.0,3416.5
+PROD0109,Safari Backpacks & Bags Model-109,Fashion,Backpacks & Bags,Safari,1299.0,717.99
+PROD0110,Adidas Gym Socks & Accessories Model-110,Fashion,Gym Socks & Accessories,Adidas,849.0,459.93
+PROD0111,Roadster Men Apparel Model-111,Fashion,Men Apparel,Roadster,2899.0,1629.76
+PROD0112,Vero Moda Women Apparel Model-112,Fashion,Women Apparel,Vero Moda,4449.0,2444.36
+PROD0113,Nike Running Shoes Model-113,Fashion,Running Shoes,Nike,4499.0,2258.04
+PROD0114,American Tourister Backpacks & Bags Model-114,Fashion,Backpacks & Bags,American Tourister,1199.0,659.28
+PROD0115,HRX Gym Socks & Accessories Model-115,Fashion,Gym Socks & Accessories,HRX,399.0,208.56
+PROD0116,Allen Solly Men Apparel Model-116,Fashion,Men Apparel,Allen Solly,999.0,472.73
+PROD0117,W Women Apparel Model-117,Fashion,Women Apparel,W,2149.0,1057.85
+PROD0118,Nike Running Shoes Model-118,Fashion,Running Shoes,Nike,4149.0,2187.94
+PROD0119,Wildcraft Backpacks & Bags Model-119,Fashion,Backpacks & Bags,Wildcraft,3099.0,1524.72
+PROD0120,Puma Gym Socks & Accessories Model-120,Fashion,Gym Socks & Accessories,Puma,699.0,378.48
+PROD0121,Peter England Men Apparel Model-121,Fashion,Men Apparel,Peter England,3399.0,1927.64
+PROD0122,Fabindia Women Apparel Model-122,Fashion,Women Apparel,Fabindia,3449.0,1678.21
+PROD0123,Campus Running Shoes Model-123,Fashion,Running Shoes,Campus,2299.0,1242.23
+PROD0124,Safari Backpacks & Bags Model-124,Fashion,Backpacks & Bags,Safari,2649.0,1435.76
+PROD0125,Jockey Gym Socks & Accessories Model-125,Fashion,Gym Socks & Accessories,Jockey,749.0,359.5
+PROD0126,Levi's Men Apparel Model-126,Fashion,Men Apparel,Levi's,3149.0,1468.64
+PROD0127,Fabindia Women Apparel Model-127,Fashion,Women Apparel,Fabindia,2999.0,1704.25
+PROD0128,Puma Running Shoes Model-128,Fashion,Running Shoes,Puma,4399.0,2501.73
+PROD0129,American Tourister Backpacks & Bags Model-129,Fashion,Backpacks & Bags,American Tourister,3299.0,1766.47
+PROD0130,HRX Gym Socks & Accessories Model-130,Fashion,Gym Socks & Accessories,HRX,849.0,478.17
+PROD0131,Levi's Men Apparel Model-131,Fashion,Men Apparel,Levi's,1149.0,621.14
+PROD0132,Biba Women Apparel Model-132,Fashion,Women Apparel,,1349.0,755.74
+PROD0133,Adidas Running Shoes Model-133,Fashion,Running Shoes,Adidas,6249.0,2921.9
+PROD0134,Skybags Backpacks & Bags Model-134,Fashion,Backpacks & Bags,Skybags,1649.0,791.6
+PROD0135,Jockey Gym Socks & Accessories Model-135,Fashion,Gym Socks & Accessories,Jockey,399.0,215.2
+PROD0136,Roadster Men Apparel Model-136,Fashion,Men Apparel,Roadster,2299.0,1111.78
+PROD0137,Fabindia Women Apparel Model-137,Fashion,Women Apparel,Fabindia,1499.0,707.17
+PROD0138,Nike Running Shoes Model-138,Fashion,Running Shoes,Nike,4549.0,2635.45
+PROD0139,Wildcraft Backpacks & Bags Model-139,Fashion,Backpacks & Bags,Wildcraft,3799.0,1755.93
+PROD0140,HRX Gym Socks & Accessories Model-140,Fashion,Gym Socks & Accessories,HRX,799.0,431.19
+PROD0141,Allen Solly Men Apparel Model-141,Fashion,Men Apparel,Allen Solly,1299.0,746.05
+PROD0142,Biba Women Apparel Model-142,Fashion,Women Apparel,Biba,2749.0,1531.1
+PROD0143,Adidas Running Shoes Model-143,Fashion,Running Shoes,Adidas,3549.0,1926.69
+PROD0144,Safari Backpacks & Bags Model-144,Fashion,Backpacks & Bags,Safari,3849.0,1751.95
+PROD0145,HRX Gym Socks & Accessories Model-145,Fashion,Gym Socks & Accessories,HRX,349.0,189.19
+PROD0146,Levi's Men Apparel Model-146,Fashion,Men Apparel,Levi's,2549.0,1419.52
+PROD0147,Biba Women Apparel Model-147,Fashion,Women Apparel,Biba,1149.0,520.55
+PROD0148,Nike Running Shoes Model-148,Fashion,Running Shoes,Nike,6949.0,3610.33
+PROD0149,American Tourister Backpacks & Bags Model-149,Fashion,Backpacks & Bags,American Tourister,3899.0,2110.21
+PROD0150,Puma Gym Socks & Accessories Model-150,Fashion,Gym Socks & Accessories,Puma,449.0,237.41
+PROD0151,Levi's Men Apparel Model-151,Fashion,Men Apparel,Levi's,1649.0,793.22
+PROD0152,Vero Moda Women Apparel Model-152,Fashion,Women Apparel,Vero Moda,2749.0,1567.06
+PROD0153,Puma Running Shoes Model-153,Fashion,Running Shoes,Puma,6749.0,3677.84
+PROD0154,Wildcraft Backpacks & Bags Model-154,Fashion,Backpacks & Bags,Wildcraft,2349.0,1087.01
+PROD0155,Puma Gym Socks & Accessories Model-155,Fashion,Gym Socks & Accessories,Puma,699.0,372.77
+PROD0156,Roadster Men Apparel Model-156,Fashion,Men Apparel,Roadster,1299.0,751.26
+PROD0157,W Women Apparel Model-157,Fashion,Women Apparel,W,949.0,517.29
+PROD0158,Nike Running Shoes Model-158,Fashion,Running Shoes,Nike,4599.0,2181.4
+PROD0159,American Tourister Backpacks & Bags Model-159,Fashion,Backpacks & Bags,American Tourister,3549.0,1878.66
+PROD0160,HRX Gym Socks & Accessories Model-160,Fashion,Gym Socks & Accessories,HRX,799.0,372.05
+PROD0161,Peter England Men Apparel Model-161,Fashion,Men Apparel,Peter England,1999.0,1104.7
+PROD0162,Biba Women Apparel Model-162,Fashion,Women Apparel,Biba,3499.0,1745.49
+PROD0163,Puma Running Shoes Model-163,Fashion,Running Shoes,Puma,5899.0,3303.02
+PROD0164,American Tourister Backpacks & Bags Model-164,Fashion,Backpacks & Bags,American Tourister,2899.0,1494.63
+PROD0165,HRX Gym Socks & Accessories Model-165,Fashion,Gym Socks & Accessories,HRX,899.0,448.88
+PROD0166,Allen Solly Men Apparel Model-166,Fashion,Men Apparel,Allen Solly,3049.0,1478.62
+PROD0167,Fabindia Women Apparel Model-167,Fashion,Women Apparel,Fabindia,2199.0,1245.67
+PROD0168,Puma Running Shoes Model-168,Fashion,Running Shoes,Puma,1949.0,896.89
+PROD0169,Skybags Backpacks & Bags Model-169,Fashion,Backpacks & Bags,Skybags,3599.0,1793.18
+PROD0170,Adidas Gym Socks & Accessories Model-170,Fashion,Gym Socks & Accessories,Adidas,499.0,263.0
+PROD0171,Allen Solly Men Apparel Model-171,Fashion,Men Apparel,Allen Solly,1849.0,866.31
+PROD0172,Vero Moda Women Apparel Model-172,Fashion,Women Apparel,Vero Moda,3199.0,1603.72
+PROD0173,Puma Running Shoes Model-173,Fashion,Running Shoes,Puma,4899.0,2651.72
+PROD0174,Skybags Backpacks & Bags Model-174,Fashion,Backpacks & Bags,Skybags,1349.0,683.57
+PROD0175,Jockey Gym Socks & Accessories Model-175,Fashion,Gym Socks & Accessories,Jockey,949.0,446.62
+PROD0176,Levi's Men Apparel Model-176,Fashion,Men Apparel,Levi's,1949.0,1029.89
+PROD0177,Fabindia Women Apparel Model-177,Fashion,Women Apparel,Fabindia,1949.0,1061.27
+PROD0178,Puma Running Shoes Model-178,fashion,Running Shoes,Puma,5699.0,2670.36
+PROD0179,Wildcraft Backpacks & Bags Model-179,Fashion,Backpacks & Bags,Wildcraft,1449.0,653.66
+PROD0180,Jockey Gym Socks & Accessories Model-180,Fashion,Gym Socks & Accessories,Jockey,899.0,450.24
+PROD0181,Roadster Men Apparel Model-181,Fashion,Men Apparel,Roadster,699.0,399.34
+PROD0182,Fabindia Women Apparel Model-182,Fashion,Women Apparel,Fabindia,1349.0,644.08
+PROD0183,Nike Running Shoes Model-183,Fashion,Running Shoes,Nike,2899.0,1655.53
+PROD0184,Wildcraft Backpacks & Bags Model-184,Fashion,Backpacks & Bags,Wildcraft,1949.0,1070.6
+PROD0185,Jockey Gym Socks & Accessories Model-185,Fashion,Gym Socks & Accessories,Jockey,849.0,409.24
+PROD0186,Levi's Men Apparel Model-186,Fashion,Men Apparel,Levi's,1149.0,570.29
+PROD0187,Biba Women Apparel Model-187,Fashion,Women Apparel,Biba,899.0,456.09
+PROD0188,Puma Running Shoes Model-188,Fashion,Running Shoes,Puma,5699.0,2808.86
+PROD0189,Wildcraft Backpacks & Bags Model-189,Fashion,Backpacks & Bags,Wildcraft,2899.0,1561.72
+PROD0190,Jockey Gym Socks & Accessories Model-190,Fashion,Gym Socks & Accessories,Jockey,649.0,325.79
+PROD0191,Roadster Men Apparel Model-191,Fashion,Men Apparel,Roadster,1399.0,631.3
+PROD0192,Vero Moda Women Apparel Model-192,Fashion,Women Apparel,Vero Moda,1599.0,856.39
+PROD0193,Nike Running Shoes Model-193,Fashion,Running Shoes,Nike,5849.0,2980.91
+PROD0194,Safari Backpacks & Bags Model-194,Fashion,Backpacks & Bags,Safari,2049.0,1096.34
+PROD0195,HRX Gym Socks & Accessories Model-195,Fashion,Gym Socks & Accessories,HRX,699.0,328.2
+PROD0196,Roadster Men Apparel Model-196,Fashion,Men Apparel,Roadster,3399.0,1595.83
+PROD0197,W Women Apparel Model-197,Fashion,Women Apparel,W,2299.0,1133.9
+PROD0198,Nike Running Shoes Model-198,Fashion,Running Shoes,Nike,1699.0,864.62
+PROD0199,American Tourister Backpacks & Bags Model-199,Fashion,Backpacks & Bags,American Tourister,1699.0,830.32
+PROD0200,Adidas Gym Socks & Accessories Model-200,Fashion,Gym Socks & Accessories,Adidas,499.0,261.38
+PROD0201,Levi's Men Apparel Model-201,Fashion,Men Apparel,Levi's,1499.0,853.31
+PROD0202,W Women Apparel Model-202,Fashion,Women Apparel,W,1349.0,657.75
+PROD0203,Puma Running Shoes Model-203,Fashion,Running Shoes,Puma,5899.0,2738.08
+PROD0204,Wildcraft Backpacks & Bags Model-204,Fashion,Backpacks & Bags,Wildcraft,3849.0,1732.64
+PROD0205,Adidas Gym Socks & Accessories Model-205,Fashion,Gym Socks & Accessories,Adidas,999.0,496.18
+PROD0206,Levi's Men Apparel Model-206,Fashion,Men Apparel,Levi's,2999.0,1532.5
+PROD0207,Biba Women Apparel Model-207,Fashion,Women Apparel,Biba,1199.0,643.48
+PROD0208,Nike Running Shoes Model-208,Fashion,Running Shoes,Nike,3999.0,2170.99
+PROD0209,Safari Backpacks & Bags Model-209,Fashion,Backpacks & Bags,Safari,1249.0,567.22
+PROD0210,Puma Gym Socks & Accessories Model-210,Fashion,Gym Socks & Accessories,Puma,999.0,472.33
+PROD0211,Prestige Kitchen Appliances Model-211,Home & Kitchen,Kitchen Appliances,Prestige,8399.0,4691.87
+PROD0212,Prestige Cookware Model-212,Home & Kitchen,Cookware,Prestige,3399.0,1842.55
+PROD0213,Chumbak Home Decor Model-213,Home & Kitchen,Home Decor,Chumbak,999.0,552.35
+PROD0214,Tupperware Storage & Organizers Model-214,Home & Kitchen,Storage & Organizers,Tupperware,949.0,504.08
+PROD0215,Philips Kitchen Appliances Model-215,Home & Kitchen,Kitchen Appliances,Philips,3499.0,2195.86
+PROD0216,Cello Cookware Model-216,Home & Kitchen,Cookware,Cello,4299.0,2390.5
+PROD0217,Solimo Home Decor Model-217,Home & Kitchen,Home Decor,Solimo,1149.0,661.07
+PROD0218,Tupperware Storage & Organizers Model-218,Home & Kitchen,Storage & Organizers,Tupperware,899.0,509.61
+PROD0219,Prestige Kitchen Appliances Model-219,Home & Kitchen,Kitchen Appliances,Prestige,6149.0,3310.97
+PROD0220,Prestige Cookware Model-220,Home & Kitchen,Cookware,Prestige,4049.0,2384.33
+PROD0221,Wakefit Home Decor Model-221,Home & Kitchen,Home Decor,Wakefit,1549.0,946.15
+PROD0222,Cello Storage & Organizers Model-222,Home & Kitchen,Storage & Organizers,Cello,1299.0,723.97
+PROD0223,Prestige Kitchen Appliances Model-223,Home & Kitchen,Kitchen Appliances,Prestige,8399.0,4892.08
+PROD0224,Cello Cookware Model-224,Home & Kitchen,Cookware,Cello,3599.0,2238.44
+PROD0225,Solimo Home Decor Model-225,Home & Kitchen,Home Decor,Solimo,1099.0,658.58
+PROD0226,Cello Storage & Organizers Model-226,Home & Kitchen,Storage & Organizers,,1049.0,560.63
+PROD0227,Pigeon Kitchen Appliances Model-227,Home & Kitchen,Kitchen Appliances,Pigeon,7999.0,5091.07
+PROD0228,Hawkins Cookware Model-228,Home & Kitchen,Cookware,Hawkins,1599.0,881.19
+PROD0229,Home Centre Home Decor Model-229,Home & Kitchen,Home Decor,Home Centre,2599.0,1674.41
+PROD0230,Milton Storage & Organizers Model-230,home & kitchen,Storage & Organizers,Milton,1899.0,992.58
+PROD0231,Philips Kitchen Appliances Model-231,Home & Kitchen,Kitchen Appliances,Philips,4449.0,2380.63
+PROD0232,Cello Cookware Model-232,Home & Kitchen,Cookware,,1549.0,993.61
+PROD0233,Wakefit Home Decor Model-233,Home & Kitchen,Home Decor,Wakefit,2449.0,1557.08
+PROD0234,Milton Storage & Organizers Model-234,Home & Kitchen,Storage & Organizers,Milton,1199.0,646.48
+PROD0235,Bajaj Kitchen Appliances Model-235,Home & Kitchen,Kitchen Appliances,,2449.0,1483.87
+PROD0236,Cello Cookware Model-236,Home & Kitchen,Cookware,Cello,2549.0,1366.12
+PROD0237,Chumbak Home Decor Model-237,Home & Kitchen,Home Decor,Chumbak,1949.0,1033.19
+PROD0238,Solimo Storage & Organizers Model-238,Home & Kitchen,Storage & Organizers,Solimo,649.0,349.09
+PROD0239,Prestige Kitchen Appliances Model-239,Home & Kitchen,Kitchen Appliances,Prestige,6199.0,3252.93
+PROD0240,Hawkins Cookware Model-240,Home & Kitchen,Cookware,Hawkins,3299.0,1801.01
+PROD0241,Solimo Home Decor Model-241,Home & Kitchen,Home Decor,Solimo,1699.0,922.36
+PROD0242,Tupperware Storage & Organizers Model-242,Home & Kitchen,Storage & Organizers,Tupperware,1649.0,966.06
+PROD0243,Philips Kitchen Appliances Model-243,Home & Kitchen,Kitchen Appliances,Philips,8749.0,5616.57
+PROD0244,Cello Cookware Model-244,Home & Kitchen,Cookware,Cello,3799.0,2144.45
+PROD0245,Home Centre Home Decor Model-245,Home & Kitchen,Home Decor,Home Centre,1449.0,865.67
+PROD0246,Solimo Storage & Organizers Model-246,Home & Kitchen,Storage & Organizers,Solimo,1899.0,1211.05
+PROD0247,Bajaj Kitchen Appliances Model-247,Home & Kitchen,Kitchen Appliances,Bajaj,4849.0,3042.65
+PROD0248,Milton Cookware Model-248,Home & Kitchen,Cookware,Milton,3499.0,2136.94
+PROD0249,Wakefit Home Decor Model-249,Home & Kitchen,Home Decor,Wakefit,1899.0,1158.38
+PROD0250,Milton Storage & Organizers Model-250,Home & Kitchen,Storage & Organizers,Milton,749.0,425.28
+PROD0251,Prestige Kitchen Appliances Model-251,Home & Kitchen,Kitchen Appliances,Prestige,8549.0,4777.44
+PROD0252,Prestige Cookware Model-252,Home & Kitchen,Cookware,Prestige,2499.0,1409.7
+PROD0253,Home Centre Home Decor Model-253,home & kitchen,Home Decor,Home Centre,2999.0,1710.4
+PROD0254,Cello Storage & Organizers Model-254,Home & Kitchen,Storage & Organizers,Cello,1949.0,1239.24
+PROD0255,Bajaj Kitchen Appliances Model-255,Home & Kitchen,Kitchen Appliances,Bajaj,8249.0,5138.98
+PROD0256,Prestige Cookware Model-256,Home & Kitchen,Cookware,Prestige,3649.0,2181.41
+PROD0257,Chumbak Home Decor Model-257,Home & Kitchen,Home Decor,Chumbak,1399.0,824.07
+PROD0258,Milton Storage & Organizers Model-258,Home & Kitchen,Storage & Organizers,Milton,499.0,317.78
+PROD0259,Pigeon Kitchen Appliances Model-259,Home & Kitchen,Kitchen Appliances,Pigeon,6799.0,3824.4
+PROD0260,Cello Cookware Model-260,Home & Kitchen ,Cookware,Cello,2399.0,1382.55
+PROD0261,Chumbak Home Decor Model-261,Home & Kitchen,Home Decor,Chumbak,549.0,298.4
+PROD0262,Milton Storage & Organizers Model-262,Home & Kitchen,Storage & Organizers,Milton,549.0,295.5
+PROD0263,Philips Kitchen Appliances Model-263,Home & Kitchen,Kitchen Appliances,Philips,8449.0,5015.23
+PROD0264,Hawkins Cookware Model-264,Home & Kitchen,Cookware,Hawkins,3199.0,1811.53
+PROD0265,Wakefit Home Decor Model-265,Home & Kitchen,Home Decor,Wakefit,2549.0,1517.01
+PROD0266,Tupperware Storage & Organizers Model-266,Home & Kitchen,Storage & Organizers,Tupperware,549.0,300.14
+PROD0267,Bajaj Kitchen Appliances Model-267,Home & Kitchen,Kitchen Appliances,Bajaj,1799.0,955.47
+PROD0268,Milton Cookware Model-268,Home & Kitchen,Cookware,Milton,3749.0,2057.55
+PROD0269,Wakefit Home Decor Model-269,Home & Kitchen,Home Decor,Wakefit,1099.0,641.52
+PROD0270,Cello Storage & Organizers Model-270,Home & Kitchen,Storage & Organizers,Cello,1299.0,712.1
+PROD0271,Philips Kitchen Appliances Model-271,Home & Kitchen,Kitchen Appliances,Philips,4549.0,2907.21
+PROD0272,Prestige Cookware Model-272,Home & Kitchen,Cookware,,4049.0,2385.22
+PROD0273,Chumbak Home Decor Model-273,Home & Kitchen,Home Decor,Chumbak,1549.0,908.27
+PROD0274,Solimo Storage & Organizers Model-274,Home & Kitchen,Storage & Organizers,Solimo,1999.0,1047.16
+PROD0275,Bajaj Kitchen Appliances Model-275,Home & Kitchen,Kitchen Appliances,Bajaj,5399.0,3279.17
+PROD0276,Hawkins Cookware Model-276,Home & Kitchen,Cookware,,2899.0,1527.66
+PROD0277,Chumbak Home Decor Model-277,Home & Kitchen,Home Decor,Chumbak,1199.0,682.27
+PROD0278,Milton Storage & Organizers Model-278,Home & Kitchen,Storage & Organizers,Milton,1499.0,955.32
+PROD0279,Philips Kitchen Appliances Model-279,Home & Kitchen,Kitchen Appliances,Philips,1949.0,1127.31
+PROD0280,Milton Cookware Model-280,Home & Kitchen,Cookware,Milton,4349.0,2660.62
+PROD0281,Chumbak Home Decor Model-281,Home & Kitchen,Home Decor,Chumbak,2899.0,1697.14
+PROD0282,Solimo Storage & Organizers Model-282,Home & Kitchen,Storage & Organizers,Solimo,1749.0,917.81
+PROD0283,Bajaj Kitchen Appliances Model-283,Home & Kitchen,Kitchen Appliances,Bajaj,8449.0,4916.52
+PROD0284,Prestige Cookware Model-284,Home & Kitchen,Cookware,Prestige,849.0,451.85
+PROD0285,Wakefit Home Decor Model-285,Home & Kitchen,Home Decor,Wakefit,699.0,368.57
+PROD0286,Solimo Storage & Organizers Model-286,Home & Kitchen,Storage & Organizers,Solimo,949.0,510.02
+PROD0287,Prestige Kitchen Appliances Model-287,Home & Kitchen,Kitchen Appliances,Prestige,2599.0,1503.52
+PROD0288,Prestige Cookware Model-288,Home & Kitchen,Cookware,Prestige,949.0,564.35
+PROD0289,Solimo Home Decor Model-289,Home & Kitchen,Home Decor,Solimo,1949.0,1094.79
+PROD0290,Tupperware Storage & Organizers Model-290,Home & Kitchen,Storage & Organizers,Tupperware,1399.0,869.58
+PROD0291,Prestige Kitchen Appliances Model-291,Home & Kitchen,Kitchen Appliances,Prestige,3649.0,2139.34
+PROD0292,Hawkins Cookware Model-292,Home & Kitchen,Cookware,Hawkins,3699.0,2242.16
+PROD0293,Home Centre Home Decor Model-293,Home & Kitchen,Home Decor,Home Centre,1549.0,927.36
+PROD0294,Cello Storage & Organizers Model-294,Home & Kitchen,Storage & Organizers,Cello,1299.0,747.62
+PROD0295,Pigeon Kitchen Appliances Model-295,Home & Kitchen,Kitchen Appliances,Pigeon,4899.0,2663.33
+PROD0296,Hawkins Cookware Model-296,Home & Kitchen,Cookware,Hawkins,2849.0,1627.77
+PROD0297,Wakefit Home Decor Model-297,Home & Kitchen,Home Decor,Wakefit,2849.0,1685.55
+PROD0298,Milton Storage & Organizers Model-298,Home & Kitchen,Storage & Organizers,Milton,1499.0,967.92
+PROD0299,Prestige Kitchen Appliances Model-299,Home & Kitchen,Kitchen Appliances,Prestige,7699.0,4384.22
+PROD0300,Prestige Cookware Model-300,Home & Kitchen,Cookware,Prestige,2599.0,1488.21
+PROD0301,Dot & Key Skincare Cleansers Model-301,Beauty,Skincare Cleansers,Dot & Key,849.0,331.75
+PROD0302,Derma Co Sunscreens & Serums Model-302,Beauty,Sunscreens & Serums,Derma Co,1049.0,415.84
+PROD0303,Dove Haircare Model-303,Beauty,Haircare,Dove,649.0,321.81
+PROD0304,Skinn Fragrances Model-304,Beauty,Fragrances,Skinn,1149.0,588.57
+PROD0305,Dot & Key Skincare Cleansers Model-305,Beauty,Skincare Cleansers,Dot & Key,749.0,300.57
+PROD0306,Plum Sunscreens & Serums Model-306,Beauty,Sunscreens & Serums,Plum,499.0,240.73
+PROD0307,WOW Haircare Model-307,Beauty,Haircare,WOW,949.0,445.32
+PROD0308,Skinn Fragrances Model-308,Beauty,Fragrances,Skinn,2999.0,1324.69
+PROD0309,Dot & Key Skincare Cleansers Model-309,Beauty,Skincare Cleansers,Dot & Key,799.0,350.35
+PROD0310,L'Oreal Sunscreens & Serums Model-310,Beauty,Sunscreens & Serums,L'Oreal,949.0,400.0
+PROD0311,Mamaearth Haircare Model-311,Beauty,Haircare,Mamaearth,699.0,320.89
+PROD0312,Bella Vita Fragrances Model-312,Beauty,Fragrances,Bella Vita,999.0,458.26
+PROD0313,Dot & Key Skincare Cleansers Model-313,Beauty,Skincare Cleansers,Dot & Key,1249.0,546.08
+PROD0314,Minimalist Sunscreens & Serums Model-314,Beauty,Sunscreens & Serums,Minimalist,1349.0,552.7
+PROD0315,L'Oreal Haircare Model-315,Beauty,Haircare,L'Oreal,949.0,421.97
+PROD0316,Bella Vita Fragrances Model-316,Beauty,Fragrances,Bella Vita,2849.0,1402.49
+PROD0317,Dot & Key Skincare Cleansers Model-317,Beauty,Skincare Cleansers,Dot & Key,899.0,359.17
+PROD0318,L'Oreal Sunscreens & Serums Model-318,Beauty,Sunscreens & Serums,L'Oreal,449.0,210.19
+PROD0319,L'Oreal Haircare Model-319,Beauty,Haircare,L'Oreal,899.0,367.54
+PROD0320,Bella Vita Fragrances Model-320,Beauty,Fragrances,Bella Vita,1599.0,656.68
+PROD0321,Dot & Key Skincare Cleansers Model-321,Beauty,Skincare Cleansers,Dot & Key,1049.0,490.64
+PROD0322,Derma Co Sunscreens & Serums Model-322,Beauty,Sunscreens & Serums,Derma Co,1299.0,512.7
+PROD0323,L'Oreal Haircare Model-323,Beauty,Haircare,L'Oreal,449.0,218.86
+PROD0324,Wild Stone Fragrances Model-324,Beauty,Fragrances,Wild Stone,1849.0,741.97
+PROD0325,Mamaearth Skincare Cleansers Model-325,Beauty,Skincare Cleansers,Mamaearth,399.0,175.92
+PROD0326,L'Oreal Sunscreens & Serums Model-326,Beauty,Sunscreens & Serums,L'Oreal,1099.0,466.53
+PROD0327,WOW Haircare Model-327,Beauty,Haircare,WOW,1199.0,623.1
+PROD0328,Skinn Fragrances Model-328,Beauty,Fragrances,Skinn,1249.0,508.56
+PROD0329,Cetaphil Skincare Cleansers Model-329,Beauty,Skincare Cleansers,Cetaphil,899.0,381.16
+PROD0330,L'Oreal Sunscreens & Serums Model-330,Beauty,Sunscreens & Serums,L'Oreal,799.0,371.75
+PROD0331,WOW Haircare Model-331,Beauty,Haircare,WOW,499.0,223.22
+PROD0332,Bella Vita Fragrances Model-332,Beauty,Fragrances,Bella Vita,3449.0,1457.49
+PROD0333,Mamaearth Skincare Cleansers Model-333,beauty,Skincare Cleansers,Mamaearth,1049.0,487.54
+PROD0334,Plum Sunscreens & Serums Model-334,Beauty,Sunscreens & Serums,Plum,1049.0,414.5
+PROD0335,WOW Haircare Model-335,Beauty,Haircare,WOW,499.0,239.41
+PROD0336,Fogg Fragrances Model-336,Beauty,Fragrances,Fogg,2399.0,978.04
+PROD0337,Mamaearth Skincare Cleansers Model-337,Beauty,Skincare Cleansers,Mamaearth,399.0,192.75
+PROD0338,Plum Sunscreens & Serums Model-338,Beauty,Sunscreens & Serums,Plum,999.0,382.27
+PROD0339,Mamaearth Haircare Model-339,Beauty,Haircare,Mamaearth,849.0,415.2
+PROD0340,Bella Vita Fragrances Model-340,Beauty,Fragrances,Bella Vita,749.0,315.02
+PROD0341,Cetaphil Skincare Cleansers Model-341,Beauty,Skincare Cleansers,Cetaphil,449.0,209.5
+PROD0342,Derma Co Sunscreens & Serums Model-342,Beauty,Sunscreens & Serums,Derma Co,449.0,222.05
+PROD0343,L'Oreal Haircare Model-343,Beauty,Haircare,L'Oreal,1149.0,572.38
+PROD0344,Wild Stone Fragrances Model-344,Beauty ,Fragrances,Wild Stone,1649.0,645.16
+PROD0345,Mamaearth Skincare Cleansers Model-345,Beauty,Skincare Cleansers,,699.0,283.58
+PROD0346,Derma Co Sunscreens & Serums Model-346,Beauty,Sunscreens & Serums,Derma Co,1299.0,579.04
+PROD0347,WOW Haircare Model-347,Beauty,Haircare,WOW,599.0,286.26
+PROD0348,Wild Stone Fragrances Model-348,Beauty,Fragrances,Wild Stone,2299.0,1171.51
+PROD0349,Mamaearth Skincare Cleansers Model-349,Beauty,Skincare Cleansers,Mamaearth,599.0,255.38
+PROD0350,Minimalist Sunscreens & Serums Model-350,Beauty,Sunscreens & Serums,Minimalist,649.0,289.28
+PROD0351,L'Oreal Haircare Model-351,Beauty,Haircare,L'Oreal,1049.0,426.39
+PROD0352,Skinn Fragrances Model-352,Beauty,Fragrances,Skinn,1499.0,734.46
+PROD0353,Mamaearth Skincare Cleansers Model-353,Beauty,Skincare Cleansers,,949.0,367.91
+PROD0354,Minimalist Sunscreens & Serums Model-354,Beauty,Sunscreens & Serums,Minimalist,1249.0,593.25
+PROD0355,L'Oreal Haircare Model-355,Beauty,Haircare,L'Oreal,399.0,168.48
+PROD0356,Bella Vita Fragrances Model-356,Beauty,Fragrances,Bella Vita,1949.0,747.7
+PROD0357,Cetaphil Skincare Cleansers Model-357,Beauty,Skincare Cleansers,Cetaphil,849.0,342.4
+PROD0358,Plum Sunscreens & Serums Model-358,Beauty,Sunscreens & Serums,Plum,999.0,489.73
+PROD0359,Mamaearth Haircare Model-359,Beauty,Haircare,Mamaearth,849.0,430.71
+PROD0360,Fogg Fragrances Model-360,Beauty,Fragrances,Fogg,2399.0,1122.34
+PROD0361,Dot & Key Skincare Cleansers Model-361,Beauty,Skincare Cleansers,Dot & Key,649.0,331.48
+PROD0362,Plum Sunscreens & Serums Model-362,Beauty,Sunscreens & Serums,Plum,649.0,270.58
+PROD0363,WOW Haircare Model-363,Beauty,Haircare,WOW,949.0,407.27
+PROD0364,Wild Stone Fragrances Model-364,Beauty,Fragrances,Wild Stone,3249.0,1287.14
+PROD0365,Dot & Key Skincare Cleansers Model-365,Beauty,Skincare Cleansers,Dot & Key,799.0,402.94
+PROD0366,Derma Co Sunscreens & Serums Model-366,Beauty,Sunscreens & Serums,Derma Co,549.0,269.44
+PROD0367,Mamaearth Haircare Model-367,Beauty ,Haircare,Mamaearth,499.0,224.23
+PROD0368,Bella Vita Fragrances Model-368,Beauty,Fragrances,Bella Vita,3199.0,1488.61
+PROD0369,Dot & Key Skincare Cleansers Model-369,Beauty,Skincare Cleansers,Dot & Key,449.0,194.89
+PROD0370,Minimalist Sunscreens & Serums Model-370,Beauty,Sunscreens & Serums,Minimalist,1149.0,559.06
+PROD0371,L'Oreal Haircare Model-371,Beauty,Haircare,L'Oreal,849.0,394.91
+PROD0372,Fogg Fragrances Model-372,Beauty,Fragrances,Fogg,1899.0,982.81
+PROD0373,Cetaphil Skincare Cleansers Model-373,Beauty,Skincare Cleansers,Cetaphil,1199.0,575.28
+PROD0374,L'Oreal Sunscreens & Serums Model-374,Beauty,Sunscreens & Serums,L'Oreal,1199.0,562.88
+PROD0375,WOW Haircare Model-375,Beauty ,Haircare,WOW,999.0,414.17
+PROD0376,Boldfit Fitness Equipment Model-376,Sports,Fitness Equipment,Boldfit,2999.0,1518.01
+PROD0377,Cosco Cricket & Badminton Model-377,Sports,Cricket & Badminton,Cosco,1499.0,888.46
+PROD0378,Lifelong Yoga & Recovery Model-378,Sports,Yoga & Recovery,Lifelong,1299.0,740.81
+PROD0379,Nivia Fitness Equipment Model-379,Sports,Fitness Equipment,Nivia,4049.0,2433.48
+PROD0380,Yonex Cricket & Badminton Model-380,Sports,Cricket & Badminton,Yonex,1549.0,782.35
+PROD0381,Boldfit Yoga & Recovery Model-381,Sports,Yoga & Recovery,Boldfit,1399.0,772.59
+PROD0382,Boldfit Fitness Equipment Model-382,Sports,Fitness Equipment,Boldfit,2499.0,1447.14
+PROD0383,Cosco Cricket & Badminton Model-383,Sports,Cricket & Badminton,Cosco,2099.0,1154.18
+PROD0384,Strauss Yoga & Recovery Model-384,Sports,Yoga & Recovery,Strauss,1399.0,771.29
+PROD0385,Strauss Fitness Equipment Model-385,Sports,Fitness Equipment,Strauss,1499.0,784.13
+PROD0386,SG Cricket & Badminton Model-386,Sports,Cricket & Badminton,,2399.0,1492.68
+PROD0387,Strauss Yoga & Recovery Model-387,Sports,Yoga & Recovery,Strauss,549.0,294.86
+PROD0388,Boldfit Fitness Equipment Model-388,Sports,Fitness Equipment,Boldfit,4349.0,2221.13
+PROD0389,Yonex Cricket & Badminton Model-389,Sports,Cricket & Badminton,Yonex,1699.0,903.72
+PROD0390,Lifelong Yoga & Recovery Model-390,Sports ,Yoga & Recovery,Lifelong,1899.0,1210.56
+PROD0391,Decathlon Fitness Equipment Model-391,sports,Fitness Equipment,Decathlon,1449.0,865.57
+PROD0392,SS Cricket & Badminton Model-392,Sports,Cricket & Badminton,SS,3599.0,1906.08
+PROD0393,Strauss Yoga & Recovery Model-393,Sports,Yoga & Recovery,Strauss,549.0,283.2
+PROD0394,Boldfit Fitness Equipment Model-394,Sports,Fitness Equipment,,5899.0,2978.42
+PROD0395,Yonex Cricket & Badminton Model-395,Sports,Cricket & Badminton,Yonex,2949.0,1556.06
+PROD0396,Boldfit Yoga & Recovery Model-396,Sports,Yoga & Recovery,Boldfit,1449.0,800.55
+PROD0397,Boldfit Fitness Equipment Model-397,Sports,Fitness Equipment,Boldfit,4649.0,2564.44
+PROD0398,SS Cricket & Badminton Model-398,Sports,Cricket & Badminton,SS,3499.0,2069.42
+PROD0399,Boldfit Yoga & Recovery Model-399,Sports,Yoga & Recovery,Boldfit,1849.0,1104.8
+PROD0400,Strauss Fitness Equipment Model-400,Sports,Fitness Equipment,Strauss,5099.0,2944.32
+PROD0401,SG Cricket & Badminton Model-401,Sports,Cricket & Badminton,SG,849.0,519.87
+PROD0402,Lifelong Yoga & Recovery Model-402,Sports,Yoga & Recovery,Lifelong,1999.0,1134.59
+PROD0403,Decathlon Fitness Equipment Model-403,Sports,Fitness Equipment,Decathlon,4849.0,2908.68
+PROD0404,SG Cricket & Badminton Model-404,Sports,Cricket & Badminton,SG,1449.0,814.59
+PROD0405,Decathlon Yoga & Recovery Model-405,Sports,Yoga & Recovery,Decathlon,749.0,406.44
+PROD0406,Nivia Fitness Equipment Model-406,Sports,Fitness Equipment,Nivia,2049.0,1261.59
+PROD0407,Cosco Cricket & Badminton Model-407,Sports,Cricket & Badminton,Cosco,899.0,510.98
+PROD0408,Strauss Yoga & Recovery Model-408,Sports ,Yoga & Recovery,Strauss,1799.0,905.84
+PROD0409,Nivia Fitness Equipment Model-409,Sports,Fitness Equipment,Nivia,4899.0,3060.81
+PROD0410,SG Cricket & Badminton Model-410,Sports,Cricket & Badminton,SG,999.0,528.07
+PROD0411,Boldfit Yoga & Recovery Model-411,Sports,Yoga & Recovery,Boldfit,849.0,447.12
+PROD0412,Nivia Fitness Equipment Model-412,Sports,Fitness Equipment,Nivia,2049.0,1231.41
+PROD0413,Yonex Cricket & Badminton Model-413,Sports,Cricket & Badminton,Yonex,2699.0,1521.96
+PROD0414,Lifelong Yoga & Recovery Model-414,Sports,Yoga & Recovery,Lifelong,1399.0,751.29
+PROD0415,Decathlon Fitness Equipment Model-415,Sports,Fitness Equipment,Decathlon,1149.0,661.16
+PROD0416,SS Cricket & Badminton Model-416,Sports,Cricket & Badminton,SS,3299.0,2021.24
+PROD0417,Strauss Yoga & Recovery Model-417,Sports,Yoga & Recovery,Strauss,1649.0,944.44
+PROD0418,Strauss Fitness Equipment Model-418,Sports,Fitness Equipment,Strauss,5049.0,2835.3
+PROD0419,SS Cricket & Badminton Model-419,sports,Cricket & Badminton,SS,1299.0,811.91
+PROD0420,Strauss Yoga & Recovery Model-420,Sports,Yoga & Recovery,Strauss,749.0,394.53
+PROD0421,Boldfit Fitness Equipment Model-421,Sports,Fitness Equipment,Boldfit,1799.0,969.22
+PROD0422,Cosco Cricket & Badminton Model-422,Sports,Cricket & Badminton,Cosco,1599.0,993.08
+PROD0423,Strauss Yoga & Recovery Model-423,Sports,Yoga & Recovery,Strauss,1149.0,650.54
+PROD0424,Boldfit Fitness Equipment Model-424,Sports,Fitness Equipment,Boldfit,999.0,543.62
+PROD0425,Yonex Cricket & Badminton Model-425,Sports,Cricket & Badminton,Yonex,3349.0,1854.19
+PROD0426,Lifelong Yoga & Recovery Model-426,Sports,Yoga & Recovery,Lifelong,1249.0,662.52
+PROD0427,Boldfit Fitness Equipment Model-427,Sports,Fitness Equipment,Boldfit,5349.0,2763.72
+PROD0428,Cosco Cricket & Badminton Model-428,Sports,Cricket & Badminton,Cosco,2849.0,1504.51
+PROD0429,Boldfit Yoga & Recovery Model-429,Sports,Yoga & Recovery,Boldfit,1799.0,944.31
+PROD0430,Decathlon Fitness Equipment Model-430,Sports,Fitness Equipment,Decathlon,4699.0,2382.95
+PROD0431,SS Cricket & Badminton Model-431,Sports,Cricket & Badminton,SS,4499.0,2732.69
+PROD0432,Strauss Yoga & Recovery Model-432,Sports,Yoga & Recovery,Strauss,1199.0,625.63
+PROD0433,Strauss Fitness Equipment Model-433,Sports,Fitness Equipment,Strauss,2799.0,1522.77
+PROD0434,SG Cricket & Badminton Model-434,Sports,Cricket & Badminton,SG,3649.0,2233.91
+PROD0435,Decathlon Yoga & Recovery Model-435,Sports,Yoga & Recovery,Decathlon,1049.0,541.54
+PROD0436,Nivia Fitness Equipment Model-436,Sports,Fitness Equipment,Nivia,5749.0,2957.54
+PROD0437,SG Cricket & Badminton Model-437,Sports,Cricket & Badminton,SG,3199.0,1640.01
+PROD0438,Strauss Yoga & Recovery Model-438,Sports,Yoga & Recovery,Strauss,1049.0,572.87
+PROD0439,Decathlon Fitness Equipment Model-439,Sports,Fitness Equipment,Decathlon,849.0,539.14
+PROD0440,SG Cricket & Badminton Model-440,Sports,Cricket & Badminton,SG,1349.0,698.53
+PROD0441,HarperCollins Business & Finance Model-441,Books,Business & Finance,HarperCollins,699.0,355.83
+PROD0442,Fingerprint Self-Help Model-442,Books,Self-Help,Fingerprint,299.0,159.57
+PROD0443,McGraw Hill Tech & Exam Prep Model-443,Books,Tech & Exam Prep,,1099.0,531.79
+PROD0444,HarperCollins Business & Finance Model-444,Books,Business & Finance,HarperCollins,849.0,485.84
+PROD0445,Penguin Self-Help Model-445,Books,Self-Help,Penguin,649.0,313.73
+PROD0446,O'Reilly Tech & Exam Prep Model-446,Books,Tech & Exam Prep,O'Reilly,1099.0,546.89
+PROD0447,Wiley Business & Finance Model-447,Books,Business & Finance,Wiley,549.0,293.32
+PROD0448,Jaico Self-Help Model-448,Books,Self-Help,Jaico,549.0,320.26
+PROD0449,Arihant Tech & Exam Prep Model-449,Books,Tech & Exam Prep,Arihant,1199.0,628.09
+PROD0450,Jaico Business & Finance Model-450,Books,Business & Finance,Jaico,549.0,335.73
+PROD0451,Penguin Self-Help Model-451,Books,Self-Help,Penguin,549.0,266.32
+PROD0452,McGraw Hill Tech & Exam Prep Model-452,Books,Tech & Exam Prep,McGraw Hill,849.0,454.6
+PROD0453,Wiley Business & Finance Model-453,Books,Business & Finance,Wiley,549.0,304.8
+PROD0454,Rupa Self-Help Model-454,Books,Self-Help,Rupa,399.0,228.49
+PROD0455,Arihant Tech & Exam Prep Model-455,Books,Tech & Exam Prep,Arihant,449.0,242.18
+PROD0456,HarperCollins Business & Finance Model-456,Books,Business & Finance,HarperCollins,749.0,456.97
+PROD0457,Fingerprint Self-Help Model-457,Books,Self-Help,Fingerprint,249.0,135.78
+PROD0458,Arihant Tech & Exam Prep Model-458,Books,Tech & Exam Prep,Arihant,449.0,248.26
+PROD0459,Jaico Business & Finance Model-459,Books,Business & Finance,Jaico,499.0,240.15
+PROD0460,Penguin Self-Help Model-460,Books,Self-Help,Penguin,449.0,222.33
+PROD0461,O'Reilly Tech & Exam Prep Model-461,Books,Tech & Exam Prep,O'Reilly,749.0,463.07
+PROD0462,Penguin Business & Finance Model-462,Books,Business & Finance,Penguin,599.0,322.52
+PROD0463,Jaico Self-Help Model-463,Books,Self-Help,Jaico,249.0,147.72
+PROD0464,Arihant Tech & Exam Prep Model-464,Books,Tech & Exam Prep,Arihant,749.0,379.52
+PROD0465,Jaico Business & Finance Model-465,Books,Business & Finance,Jaico,699.0,367.75
+PROD0466,Jaico Self-Help Model-466,Books,Self-Help,Jaico,349.0,188.13
+PROD0467,McGraw Hill Tech & Exam Prep Model-467,Books,Tech & Exam Prep,McGraw Hill,1199.0,625.66
+PROD0468,HarperCollins Business & Finance Model-468,Books,Business & Finance,HarperCollins,599.0,311.35
+PROD0469,Jaico Self-Help Model-469,Books,Self-Help,Jaico,699.0,345.76
+PROD0470,McGraw Hill Tech & Exam Prep Model-470,Books,Tech & Exam Prep,McGraw Hill,949.0,536.44
+PROD0471,Penguin Business & Finance Model-471,Books,Business & Finance,Penguin,449.0,220.3
+PROD0472,Penguin Self-Help Model-472,Books,Self-Help,Penguin,299.0,160.26
+PROD0473,O'Reilly Tech & Exam Prep Model-473,Books,Tech & Exam Prep,O'Reilly,899.0,509.5
+PROD0474,Wiley Business & Finance Model-474,Books,Business & Finance,Wiley,299.0,166.41
+PROD0475,Rupa Self-Help Model-475,Books,Self-Help,Rupa,199.0,113.67
+PROD0476,McGraw Hill Tech & Exam Prep Model-476,Books,Tech & Exam Prep,McGraw Hill,949.0,518.89
+PROD0477,HarperCollins Business & Finance Model-477,Books,Business & Finance,HarperCollins,799.0,394.46
+PROD0478,Jaico Self-Help Model-478,Books,Self-Help,Jaico,349.0,168.14
+PROD0479,Pearson Tech & Exam Prep Model-479,Books,Tech & Exam Prep,Pearson,849.0,500.48
+PROD0480,Penguin Business & Finance Model-480,Books,Business & Finance,Penguin,299.0,170.63
+PROD0481,Rupa Self-Help Model-481,Books,Self-Help,Rupa,549.0,269.06
+PROD0482,McGraw Hill Tech & Exam Prep Model-482,Books,Tech & Exam Prep,McGraw Hill,649.0,379.63
+PROD0483,HarperCollins Business & Finance Model-483,Books,Business & Finance,HarperCollins,499.0,254.05
+PROD0484,Jaico Self-Help Model-484,Books,Self-Help,Jaico,599.0,320.43
+PROD0485,Pearson Tech & Exam Prep Model-485,Books,Tech & Exam Prep,Pearson,1199.0,684.76
+PROD0486,HarperCollins Business & Finance Model-486,Books,Business & Finance,HarperCollins,899.0,522.58
+PROD0487,Penguin Self-Help Model-487,Books,Self-Help,Penguin,299.0,156.48
+PROD0488,O'Reilly Tech & Exam Prep Model-488,Books,Tech & Exam Prep,O'Reilly,349.0,211.25
+PROD0489,HarperCollins Business & Finance Model-489,books,Business & Finance,HarperCollins,299.0,150.69
+PROD0490,Rupa Self-Help Model-490,Books,Self-Help,Rupa,599.0,366.22
+PROD0491,Pearson Tech & Exam Prep Model-491,Books,Tech & Exam Prep,Pearson,449.0,216.49
+PROD0492,HarperCollins Business & Finance Model-492,Books,Business & Finance,HarperCollins,399.0,198.91
+PROD0493,Rupa Self-Help Model-493,Books,Self-Help,Rupa,199.0,122.38
+PROD0494,McGraw Hill Tech & Exam Prep Model-494,Books,Tech & Exam Prep,McGraw Hill,699.0,394.03
+PROD0495,Jaico Business & Finance Model-495,Books,Business & Finance,Jaico,849.0,515.9
+PROD0496,Fingerprint Self-Help Model-496,Books,Self-Help,Fingerprint,649.0,380.37
+PROD0497,Pearson Tech & Exam Prep Model-497,Books,Tech & Exam Prep,Pearson,849.0,452.83
+PROD0498,HarperCollins Business & Finance Model-498,Books,Business & Finance,HarperCollins,399.0,221.92
+PROD0499,Fingerprint Self-Help Model-499,Books,Self-Help,Fingerprint,249.0,124.18
+PROD0500,Arihant Tech & Exam Prep Model-500,Books,Tech & Exam Prep,Arihant,649.0,384.12

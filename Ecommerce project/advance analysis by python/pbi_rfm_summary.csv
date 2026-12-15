@@ -1,0 +1,7 @@
+RFM_segment,customer_count,total_revenue,total_profit,avg_spend,avg_orders,avg_receny,customer_pct,revenue_pct,profit_pct
+Champions,1477,380828370.9,67561533.5,257839.11,16.61,39.56,14.77,66.66,65.46
+Loyal Customers,1810,89000265.85,17756715.5,49171.42,3.83,111.75,18.1,15.58,17.2
+At-Risk High Value,1282,70467493.2,10616424.93,54966.84,2.84,481.37,12.82,12.33,10.29
+Regular Customers,1054,19259337.7,3578723.22,18272.62,1.26,115.16,10.54,3.37,3.47
+Hibernating / Lost,1612,11730521.7,3695759.0,7277.0,1.13,587.42,16.12,2.05,3.58
+No Delivered Orders,2765,0.0,0.0,0.0,0.0,,27.65,0.0,0.0
